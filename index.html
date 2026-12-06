@@ -1,533 +1,601 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="SENS studio — масаж і б’юті-ритуали у Кропивницькому. Простір відновлення на Театральній, 28.">
-<title>SENS studio — Масаж в Кропивницькому</title>
-
-<!-- Іконка сайту (Favicon) за офіційними вимогами Google Пошуку (кратно 48px, формат PNG) -->
-<link rel="icon" type="image/png" sizes="48x48" href="https://sensstudio.com.ua/images/logo-google1.png">
-<link rel="icon" type="image/png" sizes="96x96" href="https://sensstudio.com.ua/images/logo-google1.png">
-<link rel="icon" type="image/png" sizes="144x144" href="https://sensstudio.com.ua/images/logo-google1.png">
-<link rel="icon" type="image/png" sizes="192x192" href="https://sensstudio.com.ua/images/logo-google1.png">
-<link rel="icon" type="image/png" sizes="512x512" href="https://sensstudio.com.ua/images/logo-google1.png">
-<link rel="icon" type="image/png" href="/images/logo-google1.png">
-<link rel="shortcut icon" type="image/png" href="/images/logo-google1.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/logo-google1.png">
-
-<!-- Мета-теги для красивого відображення посилання у соцмережах та месенджерах -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="SENS studio — повернення до себе">
-<meta property="og:description" content="Масаж і б’юті-ритуали у Кропивницькому. Простір відновлення на Театральній, 28.">
-<meta property="og:url" content="https://sensstudio.com.ua/">
-<meta property="og:image" content="https://sensstudio.com.ua/images/logo-google1.png">
-
-<!-- Структуровані дані для Google Пошуку -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HealthAndBeautyBusiness",
-  "name": "SENS studio",
-  "url": "https://sensstudio.com.ua/",
-  "logo": "https://sensstudio.com.ua/images/logo-google1.png",
-  "image": "https://sensstudio.com.ua/images/studio-atmosphere.jpg",
-  "telephone": "+380733116950",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "вул. Театральна, 28",
-    "addressLocality": "Кропивницький",
-    "addressCountry": "UA"
-  }
-}
-</script>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap');
-:root{--paper:#f5f2eb;--ink:#39382e;--muted:#737065;--line:#d9d5ca;--olive:#5d604b;--sand:#e9e3d7}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,Arial,sans-serif;font-size:14px;line-height:1.7}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer}
-button,a{-webkit-tap-highlight-color:transparent}
-button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #9a7047;outline-offset:5px}
-header{height:100px;padding:0 5.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.brand.logo{display:flex;align-items:center;justify-content:center;height:70px;width:70px;overflow:hidden;flex-shrink:0;mix-blend-mode:multiply}
-.brand.logo img{width:100%;height:100%;object-fit:contain;filter:invert(1) contrast(1.15)}
-footer .brand.logo{height:60px;width:60px}
-nav{display:flex;gap:24px;font-size:12px}
-.topcta{font-size:12px;border-bottom:1px solid;padding:9px 0}
-.eyebrow{text-transform:uppercase;letter-spacing:2.6px;font-size:10px;font-weight:600}
-.hero{padding:52px 5.5% 35px}
-.hero-top{display:flex;justify-content:space-between;align-items:center}
-.hero h1{font:400 clamp(52px,6.9vw,106px)/.99 'Cormorant Garamond',Georgia,serif;letter-spacing:-2px;margin:35px 0 32px}
-.hero h1 em{font-weight:400;color:#777a62}
-.hero-heading{display:flex;justify-content:space-between;align-items:end;gap:50px}
-.hero-copy{max-width:300px;margin:0 0 40px;color:var(--muted);font-size:13px}
-.hero-image{height:440px;position:relative;background:#6e604d url('images/studio-atmosphere.jpg') center 55%/cover;overflow:hidden}
-.hero-image:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#141d1590,transparent 70%)}
-.image-note{position:absolute;z-index:1;color:white;bottom:35px;left:35px;font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;line-height:1.2}
-.pill{display:inline-flex;align-items:center;justify-content:space-between;gap:35px;padding:17px 26px;background:var(--olive);border:1px solid var(--olive);color:white;font-size:12px}
-.pill:hover{background:#464a35}
-.hero-image .pill{position:absolute;z-index:2;bottom:35px;right:35px;background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.photo-label{text-align:right;font-size:9px;color:var(--muted);margin-top:6px}
-.underhero{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1px;padding-top:17px}
-.section{padding:100px 8%}
-.intro{display:grid;grid-template-columns:1fr 2fr;gap:80px}
-.intro h2,h2{font:400 clamp(37px,4.5vw,64px)/1.12 'Cormorant Garamond',Georgia,serif;margin:0 0 28px}
-.intro h2 em,h2 em{font-weight:400;color:#85836c}
-.intro p{color:var(--muted);max-width:630px}
-.values{display:flex;gap:50px;margin-top:38px}
-.values span{font-size:11px;display:block}
-.values b{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:500}
-.services{background:var(--sand)}
-.section-top{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:36px}
-.section-top p{max-width:280px;font-size:12px;color:var(--muted)}
-.tabs{display:flex;gap:12px;margin:30px 0}
-.tab{border:1px solid #bcb7a9;background:transparent;padding:10px 25px;border-radius:30px;font-size:12px}
-.tab.active{background:var(--ink);color:white;border-color:var(--ink)}
-.service{border-top:1px solid #c9c3b6;display:grid;grid-template-columns:50px 1fr 180px;gap:20px;padding:25px 0;align-items:center}
-.service:last-child{border-bottom:1px solid #c9c3b6}
-.number{font-size:10px;color:var(--muted)}
-.service h3{font:400 30px 'Cormorant Garamond',Georgia,serif;margin:0 0 4px}
-.service p{font-size:12px;color:var(--muted);margin:0;max-width:580px}
-.service button{background:transparent;border:0;text-align:right;font-size:11px;color:var(--ink)}
-.service button span{font-size:20px;margin-left:20px}
-.tag{font:500 8px Manrope,sans-serif;letter-spacing:1px;display:inline-block;vertical-align:middle;border:1px solid #aca48d;padding:3px 8px;margin-left:12px}
-.service-meta{display:block;font-size:12px;color:var(--ink);margin-top:9px}
-.price-note{font-size:10px;color:var(--muted);margin-top:22px}
-.ritual{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}
-.ritual-art{min-height:450px;background:radial-gradient(ellipse at 50% 88%,#d7b786 0%,#9b7650 30%,#4c4939 67%,#363c31 100%);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.ring{width:215px;height:270px;border:1px solid #dcca9f80;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 70px #d6ba7c30,inset 0 0 65px #d6ba7c25}
-.ring:before{content:'';display:block;width:190px;height:250px;border:1px solid #e6ca9850;border-radius:50%;transform:rotate(45deg)}
-.art-word{position:absolute;font:italic 65px 'Cormorant Garamond',Georgia,serif;color:#f6e6c5}
-.ritual-art small{position:absolute;bottom:26px;color:#e5dbc6;font-size:9px;letter-spacing:3px}
-.ritual p{color:var(--muted);font-size:13px}
-.ritual .pill{margin-top:18px}
-.gallery{padding-top:75px}
-.gallery-heading{margin:18px 0 35px}
-.photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.photo-grid figure{margin:0;min-width:0}
-.photo-grid a{display:block;overflow:hidden;background:var(--sand)}
-.photo-grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;transition:transform .5s ease}
-.photo-grid a:hover img{transform:scale(1.025)}
-.photo-grid figcaption{font-size:11px;color:var(--muted);padding:12px 0}
-.massage-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.massage-grid img{aspect-ratio:1178/2089}
-.gallery-subtitle{font:400 36px 'Cormorant Garamond',Georgia,serif;margin:55px 0 25px}
-.gallery-description{color:var(--muted);max-width:550px;margin-bottom:30px}
-.gallery-cta{margin-top:28px}
-.expert{background:#e9e9df}
-.expert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:55px;margin-top:50px}
-.expert-grid article{border-top:1px solid #c4c6b6;padding-top:23px}
-.expert h3{font:400 28px 'Cormorant Garamond',Georgia,serif}
-.expert p{font-size:12px;color:var(--muted)}
-.note{padding:15px 0;border-bottom:1px solid #c4c6b6;font-size:11px!important}
-.faq{display:grid;grid-template-columns:1fr 1.4fr;gap:80px}
-details{border-bottom:1px solid var(--line);padding:20px 0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;font-size:14px}
-summary:after{content:'+';margin-left:20px}
-details[open] summary:after{content:'−'}
-details p{font-size:12px;color:var(--muted)}
-.contact{background:var(--olive);color:var(--paper);display:grid;grid-template-columns:1.1fr 1fr;gap:10%}
-.contact p{color:#e1e2d6}
-.contact h2{font-size:64px}
-.contact .eyebrow{color:#d1d2c1}
-.contact-data{padding-top:15px}
-.contact-data .row{border-bottom:1px solid #ffffff30;padding:20px 0}
-.contact-data label{font-size:9px;letter-spacing:2px;display:block;margin-bottom:9px;text-transform:uppercase}
-.contact-data strong{font-weight:400;font-size:17px}
-.contact-data small{display:block;color:#dedfcd;font-size:11px}
-.contact-data a{overflow-wrap:anywhere}
-.contact-data .social{display:block;margin-top:8px}
-.maplink{display:inline-block;margin-top:14px;font-size:12px;border-bottom:1px solid}
-.contact .pill{background:var(--paper);color:var(--ink);border:0;margin-top:22px}
-footer{padding:35px 5.5%;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:var(--muted)}
-dialog{border:0;padding:40px;width:min(92%,500px);background:var(--paper);color:var(--ink)}
-dialog::backdrop{background:#25271c99;backdrop-filter:blur(5px)}
-dialog h2{font-size:42px}
-dialog p{font-size:13px;color:var(--muted)}
-.close{position:absolute;right:18px;top:12px;border:0;background:none;font-size:25px}
-select{width:100%;background:transparent;border:1px solid var(--line);padding:14px;color:var(--ink);margin:10px 0;font:inherit}
-.dialog-note{padding:15px;background:var(--sand)}
-.booking-actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:20px}
-.booking-actions .pill{gap:15px}
-@media(min-width:1600px){body{max-width:1600px;margin:auto}}
-@media(max-width:900px){nav{gap:15px;font-size:11px}.photo-grid{gap:14px}}
-@media(max-width:750px){
-  header{height:82px}nav{display:none}.brand.logo{height:55px;width:55px}.hero{padding-top:32px}
-  .hero-top .eyebrow{font-size:8px;letter-spacing:1.3px}.hero-top .eyebrow:last-child{display:none}
-  .hero-heading{display:block}.hero h1{font-size:57px;letter-spacing:-1px}.hero-copy{max-width:340px;margin-bottom:25px}
-  .hero-image{height:390px;background-position:center 58%}.image-note{left:22px;top:24px;bottom:auto;font-size:25px}
-  .hero-image .pill{left:22px;right:22px;bottom:22px}.underhero{font-size:8px;letter-spacing:0}.section{padding:65px 6%}
-  .intro,.ritual,.faq,.contact{grid-template-columns:1fr;gap:30px}.intro h2{margin-top:5px}.values{gap:28px}
-  .section-top{display:block}.section-top p{max-width:100%}.tabs{gap:7px;flex-wrap:wrap}.tab{padding:9px 18px}
-  .service{grid-template-columns:20px 1fr;gap:10px}.service h3{font-size:27px}.service button{grid-column:2;text-align:left;padding:8px 0 0}
-  .service .tag{font-size:7px}.ritual-art{min-height:340px}.expert-grid{grid-template-columns:1fr;gap:18px}.expert h3{margin:9px 0}
-  .contact h2{font-size:53px}footer{gap:20px;flex-wrap:wrap}
-  .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .massage-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;gap:16px}
-  .massage-grid figure{flex:0 0 80%;scroll-snap-align:start}
-  .gallery-subtitle{font-size:32px;margin-top:35px}.photo-grid figcaption{font-size:10px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo-grid img{transition:none}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SENS studio — студія краси та масажу у Кропивницькому</title>
+  <meta name="description" content="SENS studio — студія краси та масажу у Кропивницькому. Нарощення та ламінування вій, оформлення брів, масаж тіла, вогняний та парний масаж, подарункові сертифікати.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <svg class="svg-defs" aria-hidden="true">
+    <symbol id="ico-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17L17 7M8 7h9v9"/>
+    </symbol>
+    <symbol id="ico-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="ico-tg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 4L3 11.2l6.6 2.3L18 7.5l-6.4 7.7.2 4.8 3.5-3.2 4.3 2.7L21 4z"/>
+    </symbol>
+    <symbol id="ico-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6L6 18"/>
+    </symbol>
+  </svg>
 
-<header>
-  <a class="brand logo" href="#" aria-label="SENS studio — головна">
-    <img src="images/sens-logo.png" alt="SENS studio">
-  </a>
-  <nav aria-label="Головна навігація">
-    <a href="#experience">Філософія</a>
-    <a href="#services">Ритуали та послуги</a>
-    <a href="#gallery">Фото студії</a>
-    <a href="#care">Турбота</a>
-    <a href="#contacts">Контакти</a>
-  </nav>
-  <a class="topcta" href="#contacts">Ваш час для себе &#x2197;&#xFE0E;</a>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="hero-top">
-      <span class="eyebrow">Масаж &amp; beauty • Кропивницький</span>
-      <span class="eyebrow">Відчуйте. Відновіться. Поверніться до себе.</span>
-    </div>
-    <div class="hero-heading">
-      <h1>Мистецтво<br><em>відчувати себе.</em></h1>
-      <p class="hero-copy">Залиште щоденний ритм за дверима.<br>У SENS починається час для вашого тіла, спокою та внутрішнього балансу.</p>
-    </div>
-    <div class="hero-image" role="img" aria-label="Масажний кабінет SENS studio з теплим світлом">
-      <div class="image-note">Менше поспіху.<br>Більше відчуттів.</div>
-      <button type="button" class="pill book">Записатися на ритуал <span>&#x2197;&#xFE0E;</span></button>
-    </div>
-    <div class="photo-label">SENS studio · Кропивницький, Театральна, 28</div>
-    <div class="underhero">
-      <span>01 / ПРОСТІР ВІДНОВЛЕННЯ</span>
-      <a href="https://www.google.com/maps/search/?api=1&amp;query=Кропивницький+Театральна+28" target="_blank" rel="noopener">Кропивницький, вул. Театральна, 28 &#x2197;&#xFE0E;</a>
-      <span>ГОРТАЙТЕ ПОВІЛЬНО ↓</span>
-    </div>
-  </section>
-
-  <section class="section intro" id="experience">
-    <div class="eyebrow">SENS experience<br><br>Турбота, яку відчуваєш</div>
-    <div>
-      <h2>Ви багато віддаєте світу.<br><em>Залиште дещо для себе.</em></h2>
-      <p>SENS studio — простір, де можна сповільнитися та звернути увагу на власні відчуття. Тут масаж і б’юті-догляд стають особистим ритуалом: без поспіху, зайвого шуму та необхідності щось встигати.</p>
-      <p>Наш підхід — увага до вашого запиту, комфортний темп і делікатна турбота. Оберіть відновлення після насиченого дня або час, присвячений лише собі.</p>
-      <div class="values">
-        <div><b>Тіло</b><span>Відчути легкість</span></div>
-        <div><b>Думки</b><span>Знайти тишу</span></div>
-        <div><b>Ви</b><span>Бути в центрі уваги</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section services" id="services">
-    <span class="eyebrow">Меню турботи</span>
-    <div class="section-top">
-      <h2>Ваш ритуал.<br><em>Ваше відновлення.</em></h2>
-      <p>Прислухайтеся до себе.<br>Знайдіть процедуру, що відповідає вашому настрою та запиту.</p>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Категорії послуг">
-      <button type="button" id="tab-body" class="tab active" role="tab" aria-selected="true" aria-controls="service-list" data-tab="body">Масаж тіла</button>
-      <button type="button" id="tab-face" class="tab" role="tab" aria-selected="false" aria-controls="service-list" data-tab="face">Зональні масажі</button>
-      <button type="button" id="tab-beauty" class="tab" role="tab" aria-selected="false" aria-controls="service-list" data-tab="beauty">Парні та обгортання</button>
-    </div>
-    <div id="service-list" role="tabpanel" aria-labelledby="tab-body"></div>
-    <p class="price-note">Вартість вказана за один сеанс. Оберіть процедуру та зручний час в онлайн-записі.</p>
-  </section>
-
-  <section class="section ritual">
-    <div class="ritual-art" aria-hidden="true">
-      <div class="ring"></div>
-      <span class="art-word">тепло.</span>
-      <small>THE SENS SIGNATURE</small>
-    </div>
-    <div>
-      <span class="eyebrow">Фірмовий ритуал</span>
-      <h2 style="margin-top:24px">Вогняний масаж.<br><em>Особливий досвід.</em></h2>
-      <p>Виразний ритуал у меню SENS для тих, хто шукає нові відчуття й особливу атмосферу турботи про тіло.</p>
-      <p>Перед вибором обговоріть із майстром техніку, тепловий вплив та індивідуальні обмеження. Комфорт починається з відповідей на ваші запитання.</p>
-      <button type="button" class="pill book" data-service="Вогняний масаж">Обрати вогняний ритуал <span>&#x2197;&#xFE0E;</span></button>
-    </div>
-  </section>
-
-  <section class="section gallery" id="gallery">
-    <span class="eyebrow">Зазирніть у SENS</span>
-    <h2 class="gallery-heading">Наш простір.<br><em>Ваші миті спокою.</em></h2>
-    <p class="gallery-description">Світло, затишні деталі та місце, де можна сповільнитися. Познайомтеся зі студією ще до першого візиту.</p>
-    <div class="photo-grid">
-      <figure>
-        <a href="images/studio-atmosphere.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото: Масажний кабінет SENS із проєкцією на стелі">
-          <img src="images/studio-atmosphere.jpg" alt="Масажний кабінет SENS із проєкцією на стелі" loading="lazy" decoding="async" width="1178" height="1558">
-        </a>
-        <figcaption>М’яке світло та спокій</figcaption>
-      </figure>
-      <figure>
-        <a href="images/studio-details.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото: Квіти, декор і подарункові сертифікати у студії SENS">
-          <img src="images/studio-details.jpg" alt="Квіти, декор і подарункові сертифікати у студії SENS" loading="lazy" decoding="async" width="1178" height="1558">
-        </a>
-        <figcaption>Турбота в деталях</figcaption>
-      </figure>
-      <figure>
-        <a href="images/studio-interior.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото: Інтер’єр SENS із великим дзеркалом і масажним столом">
-          <img src="images/studio-interior.jpg" alt="Інтер’єр SENS із великим дзеркалом і масажним столом" loading="lazy" decoding="async" width="1152" height="1536">
-        </a>
-        <figcaption>Простір для себе</figcaption>
-      </figure>
-      <figure>
-        <a href="images/studio-beauty.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото: Обладнана зона догляду у студії SENS">
-          <img src="images/studio-beauty.jpg" alt="Обладнана зона догляду у студії SENS" loading="lazy" decoding="async" width="1152" height="1536">
-        </a>
-        <figcaption>Місце вашого відновлення</figcaption>
-      </figure>
-    </div>
-
-    <h3 class="gallery-subtitle">Масаж — у дотику й увазі.</h3>
-    <div class="photo-grid massage-grid">
-      <figure>
-        <a href="images/IMG_1382.jpeg" target="_blank" rel="noopener" aria-label="Відкрити фото: Майстриня SENS виконує масаж спини">
-          <img src="images/IMG_1382.jpeg" alt="Майстриня SENS виконує масаж спини" loading="lazy" decoding="async" width="1178" height="2089">
-        </a>
-        <figcaption>Уважність у кожному русі</figcaption>
-      </figure>
-      <figure>
-        <a href="images/IMG_1381.jpeg" target="_blank" rel="noopener" aria-label="Відкрити фото: Процес масажу спини крупним планом">
-          <img src="images/IMG_1381.jpeg" alt="Процес масажу спини крупним планом" loading="lazy" decoding="async" width="1178" height="2089">
-        </a>
-        <figcaption>Увага до вашого тіла</figcaption>
-      </figure>
-      <figure>
-        <a href="images/massage-couple.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото: Двоє майстрів виконують парний масаж у SENS">
-          <img src="images/massage-couple.jpg" alt="Двоє майстрів виконують парний масаж у SENS" loading="lazy" decoding="async" width="1178" height="2089">
-        </a>
-        <figcaption>Час для двох</figcaption>
-      </figure>
-      <figure>
-        <a href="images/IMG_0606.jpeg" target="_blank" rel="noopener" aria-label="Відкрити фото: Атмосфера та деталі процедури у SENS">
-          <img src="images/IMG_0606.jpeg" alt="Атмосфера та деталі процедури у SENS" loading="lazy" decoding="async" width="1178" height="2089">
-        </a>
-        <figcaption>Глибоке розслаблення</figcaption>
-      </figure>
-    </div>
-    <div class="gallery-cta">
-      <button type="button" class="pill book">Знайти час для себе <span>&#x2197;&#xFE0E;</span></button>
-    </div>
-  </section>
-
-  <section class="section expert" id="care">
-    <span class="eyebrow">Довіра починається з уваги</span>
-    <h2 style="margin-top:22px">Турбота —<br><em>у кожній деталі.</em></h2>
-    <div class="expert-grid">
-      <article>
-        <span class="eyebrow">01 / Знайомство</span>
-        <h3>Спершу — ваш запит</h3>
-        <p>Розкажіть про свої очікування, чутливість та бажану інтенсивність. Це допомагає обговорити відповідний формат процедури.</p>
-      </article>
-      <article>
-        <span class="eyebrow">02 / Експертність</span>
-        <h3>Підготовка та довіра</h3>
-        <p>Знайомство з майстром, його офіційною підготовкою та сертифікацією — важлива частина вибору студії.</p>
-        <p class="note">Масажист Крістіна Скрипніченко. <a href="https://www.instagram.com/kristina_massage.krop/" target="_blank" rel="noopener">Познайомитися в Instagram &#x2197;&#xFE0E;</a></p>
-      </article>
-      <article>
-        <span class="eyebrow">03 / Комфорт</span>
-        <h3>Увага до відчуттів</h3>
-        <p>Повідомляйте про дискомфорт під час процедури. Перед візитом варто обговорити протипоказання та індивідуальні особливості.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section faq">
-    <div>
-      <span class="eyebrow">Перед вашим візитом</span>
-      <h2 style="margin-top:22px">Трохи більше<br><em>ясності.</em></h2>
-    </div>
-    <div>
-      <details>
-        <summary>Як обрати свій перший масаж?</summary>
-        <p>Почніть із запиту: спокій після насиченого дня, увага до окремої зони чи догляд за обличчям. Перед записом уточніть у майстра, який формат відповідає вашим очікуванням.</p>
-      </details>
-      <details>
-        <summary>Чи можна прийти на масаж удвох?</summary>
-        <p>Так, у SENS є парний масаж: 60 хвилин — 2 000 грн. Також можна обрати масаж в 4 руки: 60 хвилин — 2 500 грн.</p>
-      </details>
-      <details>
-        <summary>Де переглянути ціни та тривалість?</summary>
-        <p>Ціни й тривалість зазначені в розділі «Ритуали та послуги». Для вибору вільного часу перейдіть до онлайн-запису Bookon або зателефонуйте +380 73 311 69 50.</p>
-      </details>
-      <details>
-        <summary>Як підготуватися до візиту?</summary>
-        <p>Заздалегідь обговоріть із майстром особливості обраного ритуалу, стан здоров’я та можливі обмеження. Залиште собі трохи часу, щоб прийти без поспіху.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="section contact" id="contacts">
-    <div>
-      <span class="eyebrow">Зустрінемося у SENS</span>
-      <h2 style="margin-top:25px">Дозвольте собі<br>цю <i>паузу.</i></h2>
-      <p>Ваш час для відновлення — ближче, ніж здається.</p>
-      <button type="button" class="pill book">Записатися на ритуал <span>&#x2197;&#xFE0E;</span></button>
-    </div>
-    <div class="contact-data">
-      <div class="row">
-        <label>Адреса</label>
-        <strong>Кропивницький<br>вул. Театральна, 28</strong><br>
-        <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Кропивницький+Театральна+28" target="_blank" rel="noopener">Відкрити на Google Maps &#x2197;&#xFE0E;</a>
-      </div>
-      <div class="row">
-        <label>Графік роботи</label>
-        <small>За попереднім записом. Онлайн-запис доступний 24/7.</small>
-      </div>
-      <div class="row">
-        <label>Зв’язок зі студією</label>
-        <small>
-          <a href="tel:+380733116950"><strong>+380 73 311 69 50</strong></a>
-          <a class="social" href="mailto:kristina.massage.krop@gmail.com">kristina.massage.krop@gmail.com</a>
-          <a class="social" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener">Instagram студії · @sens_studio.krop &#x2197;&#xFE0E;</a>
-          <a class="social" href="https://www.instagram.com/kristina_massage.krop/" target="_blank" rel="noopener">Масажист Крістіна Скрипніченко &#x2197;&#xFE0E;</a>
-        </small>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <a class="brand logo" href="#" aria-label="SENS studio — головна">
-    <img src="images/sens-logo.png" alt="SENS studio">
-  </a>
-  <span>© 2026 SENS studio · Кропивницький</span>
-  <a href="https://bookon.ua/s/sens_studio.krop" target="_blank" rel="noopener">Онлайн-запис &#x2197;&#xFE0E;</a>
-  <a href="#">Нагору ↑</a>
-</footer>
-
-<dialog id="booking">
-  <button type="button" class="close" aria-label="Закрити">×</button>
-  <span class="eyebrow">Ваш час для себе</span>
-  <h2 style="margin-top:20px">Оберіть ритуал</h2>
-  <label for="ritual-choice">Що вас цікавить?</label>
-  <select id="ritual-choice"></select>
-  <p class="dialog-note">Перейдіть до Bookon, щоб обрати процедуру та вільний час. Бронювання підтверджується на сторінці сервісу онлайн-запису.</p>
-  <div class="booking-actions">
-    <a class="pill" href="https://bookon.ua/s/sens_studio.krop" target="_blank" rel="noopener">Записатися через Bookon &#x2197;&#xFE0E;</a>
-    <a href="tel:+380733116950">Зателефонувати</a>
+  <!-- Верхня смуга -->
+  <div class="top-note">
+    <span>КРАСА · МАСАЖ · SPA</span>
+    <span class="top-note__star" aria-hidden="true">✳</span>
+    <span>ВАШ ЧАС ДЛЯ СЕБЕ</span>
+    <span class="top-note__star" aria-hidden="true">✳</span>
+    <a href="https://bookon.ua/s/sens_studio.krop" target="_blank" rel="noopener noreferrer">ОНЛАЙН-ЗАПИС ↗</a>
   </div>
-</dialog>
 
-<script>
-const services = {
-  body: [
-    ["Вогняний масаж", "Фірмовий ритуал із тепловим впливом та особливою атмосферою.", "SENS SIGNATURE", 60, 1200],
-    ["Класичний масаж", "Знайомий ритуал для розслаблення та уваги до всього тіла.", "", 60, 900],
-    ["Релакс масаж", "Час для спокою, м’якого розслаблення та відпочинку.", "", 60, 850],
-    ["Лімфодренажний масаж", "Делікатна техніка з акцентом на відчуття легкості.", "", 60, 850],
-    ["Антицелюлітний масаж", "Масаж із акцентом на догляд за тілом та обраними зонами.", "", 60, 900],
-    ["Оздоровчий масаж", "Турбота про тіло з урахуванням вашого індивідуального запиту.", "", 60, 1000],
-    ["Медовий масаж", "Масаж із медом для поціновувачів насичених доглядових ритуалів.", "", 40, 900]
-  ],
-  face: [
-    ["Масаж спини", "Зосереджена увага до спини та вашого комфорту.", "", 40, 700],
-    ["Масаж обличчя + зона декольте", "Делікатний догляд за обличчям та зоною декольте.", "", 30, 500]
-  ],
-  beauty: [
-    ["Парний масаж", "Час для відновлення, який можна розділити удвох.", "", 60, 2000],
-    ["Масаж в 4 руки", "Ритуал за участю двох майстрів.", "", 60, 2500],
-    ["Обгортання м’ятне", "Доглядовий ритуал із м’ятним обгортанням.", "", 30, 850],
-    ["Обгортання медове", "Доглядовий ритуал із медовим обгортанням.", "", 30, 850]
-  ]
-};
+  <!-- Шапка сайту -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="SENS studio — на початок">
+        <img src="assets/logo-sens-original-sharp.png" alt="SENS studio" width="128" height="67">
+      </a>
 
-const list = document.querySelector('#service-list');
-const dialog = document.querySelector('#booking');
-const choice = document.querySelector('#ritual-choice');
+      <nav class="desktop-nav" aria-label="Головна навігація">
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги</a>
+        <a href="#rituals">Ритуали</a>
+        <a href="#certificates">Сертифікати</a>
+        <a href="#careers">Вакансії</a>
+        <a href="#faq">Q&amp;A</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#contacts">Запис</a>
+      </nav>
 
-Object.values(services).flat().forEach(function(s) {
-  choice.add(new Option(s[0] + ' · ' + s[3] + ' хв · ' + s[4] + ' грн', s[0]));
-});
+      <div class="header-actions">
+        <a class="icon-link" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer" aria-label="Instagram SENS studio">
+          <svg><use href="#ico-ig"/></svg>
+        </a>
+        <button type="button" class="icon-link" data-open-booking="general" aria-label="Онлайн-запис у SENS studio">
+          <svg><use href="#ico-tg"/></svg>
+        </button>
+        <a class="phone-header" href="tel:+380733116950">+380 73 311 69 50</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+          <svg class="menu-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 16h16"/></svg>
+          <svg class="close-svg"><use href="#ico-close"/></svg>
+        </button>
+      </div>
+    </div>
 
-function render(key) {
-  list.replaceChildren();
-  services[key].forEach(function(s, i) {
-    const article = document.createElement('article');
-    article.className = 'service';
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобільне меню" hidden>
+      <a href="#about">Про нас</a>
+      <a href="#services">Послуги</a>
+      <a href="#rituals">Ритуали</a>
+      <a href="#certificates">Сертифікати</a>
+      <a href="#careers">Вакансії</a>
+      <a href="#faq">Q&amp;A</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#contacts">Контакти</a>
+      <div class="mobile-nav__bottom">
+        <a href="tel:+380733116950">+380 73 311 69 50</a>
+        <span>м. Кропивницький, вул. Театральна, 28</span>
+      </div>
+    </nav>
+  </header>
 
-    const num = document.createElement('span');
-    num.className = 'number';
-    num.textContent = '0' + (i + 1);
+  <main id="top">
+    <!-- Головний екран -->
+    <section class="container hero">
+      <div class="hero-copy">
+        <div class="eyebrow hero-eyebrow motion-intro" style="--motion-delay:0ms">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>BEAUTY · MASSAGE · SPA</span>
+          <span class="eyebrow-city">КРОПИВНИЦЬКИЙ</span>
+        </div>
 
-    const div = document.createElement('div');
-    const h3 = document.createElement('h3');
-    h3.textContent = s[0];
+        <h1 class="motion-intro" style="--motion-delay:80ms">Студія краси<br>та масажу <em>«SENS studio»</em></h1>
 
-    if (s[2]) {
-      const tag = document.createElement('span');
-      tag.className = 'tag';
-      tag.textContent = s[2];
-      h3.appendChild(tag);
-    }
+        <p class="hero-description motion-intro" style="--motion-delay:160ms">Місце, де краса зустрічається з відновленням. Дбайливі руки, продумані деталі та атмосфера, у яку хочеться повертатися.</p>
 
-    const p = document.createElement('p');
-    p.textContent = s[1];
+        <div class="hero-main-actions motion-intro" style="--motion-delay:240ms">
+          <button type="button" class="button button-dark" data-open-booking="general">
+            <span>Записатися онлайн</span>
+            <svg><use href="#ico-arrow-ur"/></svg>
+          </button>
+          <a class="text-link" href="#services">Відчути атмосферу <span>↗</span></a>
+        </div>
 
-    const strong = document.createElement('strong');
-    strong.className = 'service-meta';
-    strong.textContent = s[3] + ' хв · ' + s[4].toLocaleString('uk-UA') + ' грн';
+        <div class="hero-mini-caption motion-intro" style="--motion-delay:320ms">
+          <span>ОБЕРІТЬ СВІЙ РИТУАЛ</span>
+          <span class="caption-rule" aria-hidden="true"></span>
+          <span>01 / 02</span>
+        </div>
 
-    div.append(h3, p, strong);
+        <div class="hero-mini-grid motion-intro" style="--motion-delay:380ms">
+          <a class="photo-card mini-photo" href="#services-beauty">
+            <img src="assets/lash-portrait.webp" alt="Вії та брови у SENS studio">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="photo-card__label">Вії та брови</span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </a>
 
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'book';
-    btn.dataset.service = s[0];
-    btn.setAttribute('aria-label', 'Обрати ' + s[0]);
-    btn.textContent = 'Обрати ритуал ';
+          <a class="photo-card mini-photo" href="#services-massage">
+            <img src="assets/massage-zone-user.webp" alt="Масаж та SPA у SENS studio">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="photo-card__label">Масаж та SPA</span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </a>
+        </div>
+      </div>
 
-    const arrow = document.createElement('span');
-    arrow.innerHTML = '&#x2197;&#xFE0E;';
-    btn.appendChild(arrow);
+      <div class="hero-visual motion-intro" style="--motion-delay:140ms">
+        <div class="hero-image-wrap">
+          <img src="assets/hero-studio.webp" alt="Інтер'єр студії краси та масажу SENS studio">
+          <div class="hero-image-overlay" aria-hidden="true"></div>
+          <div class="hero-visual-top">
+            <span>SENS IS A FEELING</span>
+            <span>EST. WITH CARE</span>
+          </div>
+          <button type="button" class="hero-booking-pill" data-open-booking="general">
+            <span>Записатися</span>
+            <span class="pill-arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+        </div>
+        <div class="hero-image-under">
+          <span>ВАШ ЧАС ДЛЯ СЕБЕ</span>
+          <span>01 — 06</span>
+        </div>
+      </div>
+    </section>
 
-    article.append(num, div, btn);
-    list.appendChild(article);
-  });
-}
+    <!-- Смуга девізу -->
+    <div class="motto-strip" aria-hidden="true">
+      <div class="motto-inner">
+        MAKE TIME FOR YOURSELF <span>✳</span> BEAUTY &amp; BALANCE <span>✳</span> МАГІЯ ДОТИКУ
+      </div>
+    </div>
 
-render('body');
+    <!-- Про нас та особливі ритуали -->
+    <section class="section container motion-reveal" id="about">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">01 / ПРО НАС</span>
+          <h2>Місце, де можна <em>видихнути.</em></h2>
+        </div>
+        <p>SENS studio — це більше, ніж догляд за собою. Тут зустрічаються естетика, уважність до деталей і справжнє відновлення. Ми хочемо, щоб після кожного візиту ви відчували себе по-новому.</p>
+      </div>
 
-document.querySelectorAll('.tab').forEach(function(t, i, all) {
-  t.onclick = function() {
-    all.forEach(function(x) {
-      x.classList.remove('active');
-      x.setAttribute('aria-selected', 'false');
-    });
-    t.classList.add('active');
-    t.setAttribute('aria-selected', 'true');
-    list.setAttribute('aria-labelledby', t.id);
-    render(t.dataset.tab);
-  };
-});
+      <div class="benefits-grid">
+        <article class="benefit-card">
+          <div class="benefit-top">
+            <span>01 / ПІДХІД</span>
+            <span class="benefit-icon" aria-hidden="true">✳</span>
+          </div>
+          <h3>Увага до деталей</h3>
+          <p>Дбайливий підхід до кожного гостя та його побажань.</p>
+          <span class="benefit-line" aria-hidden="true"></span>
+        </article>
 
-document.addEventListener('click', function(e) {
-  const b = e.target.closest('.book');
-  if (b) {
-    if (b.dataset.service) choice.value = b.dataset.service;
-    dialog.showModal();
-  }
-});
+        <article class="benefit-card">
+          <div class="benefit-top">
+            <span>02 / БАЛАНС</span>
+            <span class="benefit-icon" aria-hidden="true">✳</span>
+          </div>
+          <h3>Ритуали відновлення</h3>
+          <p>Від б'юті-процедур до масажу та SPA-відпочинку.</p>
+          <span class="benefit-line" aria-hidden="true"></span>
+        </article>
 
-document.querySelector('.close').onclick = function() {
-  dialog.close();
-};
+        <article class="benefit-card">
+          <div class="benefit-top">
+            <span>03 / ПРОСТІР</span>
+            <span class="benefit-icon" aria-hidden="true">✳</span>
+          </div>
+          <h3>Своя атмосфера</h3>
+          <p>Простір, у який хочеться повертатися знову.</p>
+          <span class="benefit-line" aria-hidden="true"></span>
+        </article>
+      </div>
 
-dialog.addEventListener('click', function(e) {
-  if (e.target === dialog) {
-    dialog.close();
-  }
-});
-</script>
+      <!-- Особливі ритуали -->
+      <div class="about-special" id="rituals">
+        <div class="about-special__intro">
+          <span class="eyebrow">02 / ОСОБЛИВІ РИТУАЛИ</span>
+          <p>Ритуали, які перетворюють звичайний візит на пам'ятний момент.</p>
+        </div>
+
+        <div class="about-special__grid">
+          <article class="about-special__card">
+            <div class="about-special__image">
+              <img src="assets/fire-massage.webp" alt="Вогняний масаж у SENS studio">
+            </div>
+            <div class="about-special__body">
+              <span>RITUAL 01 / ТЕПЛО ТА ГЛИБОКЕ РОЗСЛАБЛЕННЯ</span>
+              <h3>Вогняний масаж</h3>
+              <p>Незвичний ритуал із теплом і особливою атмосферою. Перед процедурою обов'язкова консультація щодо протипоказань.</p>
+              <p style="margin-top:16px"><button type="button" class="text-link" data-service="massage-full">Переглянути в прайсі <span>↗</span></button></p>
+            </div>
+          </article>
+
+          <article class="about-special__card">
+            <div class="about-special__image">
+              <img src="assets/massage-couples-user.webp" alt="Парний масаж та масаж у 4 руки">
+            </div>
+            <div class="about-special__body">
+              <span>RITUAL 02 / ДЛЯ ДВОХ ТА В ЧОТИРИ РУКИ</span>
+              <h3>Парний масаж та масаж у 4 руки</h3>
+              <p>Поділіться відпочинком із близькою людиною або спробуйте масаж двох майстрів одночасно.</p>
+              <p style="margin-top:16px"><button type="button" class="text-link" data-service="massage-couples">Переглянути в прайсі <span>↗</span></button></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Послуги та прайс -->
+    <section class="section services-section motion-reveal" id="services">
+      <div class="container">
+        <div class="section-heading section-heading--services">
+          <div>
+            <span class="eyebrow">03 / ПОСЛУГИ ТА ПРАЙС</span>
+            <h2>Ваші ритуали <em>краси.</em></h2>
+          </div>
+          <p>Оберіть те, що потрібно саме зараз. Натисніть на картку, щоб переглянути всі процедури та ціни.</p>
+        </div>
+
+        <!-- Перша група: BEAUTY -->
+        <div class="service-divider" id="services-beauty">
+          <span>BEAUTY / ВІЇ ТА БРОВИ</span>
+          <span>01 — 03</span>
+        </div>
+
+        <div class="services-grid">
+          <button type="button" class="photo-card service-tile tile-beauty-main" data-service="lash-extensions">
+            <img src="assets/lash-portrait.webp" alt="Нарощення вій у SENS studio">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="service-tile__top">01 / BEAUTY</span>
+            <span class="photo-card__label">Нарощення вій<span class="tile-subtitle">від 500 ₴</span></span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+
+          <button type="button" class="photo-card service-tile tile-beauty-second" data-service="lash-brows">
+            <img src="assets/lashes-close.webp" alt="Ламінування вій та брови">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="service-tile__top">02 / BEAUTY</span>
+            <span class="photo-card__label">Ламінування вій та брови<span class="tile-subtitle">від 200 ₴</span></span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+
+          <button type="button" class="photo-card service-tile tile-beauty-third" data-service="face-depilation">
+            <img src="assets/beauty-tools.webp" alt="Депіляція зон обличчя">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="service-tile__top">03 / BEAUTY</span>
+            <span class="photo-card__label">Депіляція зон обличчя<span class="tile-subtitle">від 100 ₴</span></span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+        </div>
+
+        <!-- Друга група: MASSAGE -->
+        <div class="service-divider service-divider--second" id="services-massage">
+          <span>MASSAGE / РОЗСЛАБЛЕННЯ ТА SPA</span>
+          <span>04 — 06</span>
+        </div>
+
+        <div class="services-grid">
+          <button type="button" class="photo-card service-tile tile-massage-first" data-service="massage-full">
+            <img src="assets/massage-full-user.webp" alt="Повний масаж тіла">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="service-tile__top">04 / MASSAGE</span>
+            <span class="photo-card__label">Повний масаж тіла<span class="tile-subtitle">від 850 ₴</span></span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+
+          <button type="button" class="photo-card service-tile tile-massage-second" data-service="massage-zone">
+            <img src="assets/massage-zone-user.webp" alt="Зональний масаж та обгортання">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="service-tile__top">05 / MASSAGE</span>
+            <span class="photo-card__label">Зональний масаж та обгортання<span class="tile-subtitle">від 500 ₴</span></span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+
+          <button type="button" class="photo-card service-tile tile-massage-third" data-service="massage-couples">
+            <img src="assets/couples-service-only.webp" alt="Парний масаж та масаж у 4 руки">
+            <span class="photo-card__shade" aria-hidden="true"></span>
+            <span class="service-tile__top">06 / SPA FOR TWO</span>
+            <span class="photo-card__label">Парний масаж та масаж у 4 руки<span class="tile-subtitle">від 2 000 ₴</span></span>
+            <span class="photo-card__arrow" aria-hidden="true"><svg><use href="#ico-arrow-ur"/></svg></span>
+          </button>
+        </div>
+
+        <div class="services-bottom">
+          <span>Натисніть на будь-яку категорію, щоб відкрити повний перелік процедур та вартість.</span>
+          <button type="button" class="arrow-text-button" data-open-booking="general">
+            <span>Перейти до онлайн-запису</span>
+            <svg><use href="#ico-arrow-ur"/></svg>
+          </button>
+        </div>
+
+        <!-- Подарункові сертифікати -->
+        <div class="gift-certificates" id="certificates">
+          <div class="gift-inner">
+            <div class="gift-copy">
+              <span class="eyebrow">04 / ПОДАРУНКИ З ТЕПЛОМ</span>
+              <h2>Подаруйте мить <em>для себе.</em></h2>
+              <p class="gift-lead">Подарунковий сертифікат SENS studio — це турбота, яку можна відчути. На будь-яку суму або будь-яку послугу студії.</p>
+              <p><strong>Електронний або друкований формат</strong> — допоможемо підібрати номінал або конкретний ритуал для близької людини.</p>
+              <a class="button button-dark" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">
+                <span>Оформити сертифікат</span>
+                <svg><use href="#ico-arrow-ur"/></svg>
+              </a>
+            </div>
+            <div class="gift-visual">
+              <div class="gift-card-illustration" aria-label="Декоративний макет подарункового сертифіката SENS studio">
+                <span class="gift-card-top">SENS STUDIO · GIFT CARD</span>
+                <span class="gift-card-mark" aria-hidden="true">✳</span>
+                <span class="gift-card-title">Gift of care</span>
+                <span class="gift-card-bottom">ДЕКОРАТИВНИЙ МАКЕТ СЕРТИФІКАТА</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Вакансії -->
+    <section class="section container motion-reveal" id="careers">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">05 / КОМАНДА SENS</span>
+          <h2>Створюймо красу <em>разом.</em></h2>
+        </div>
+        <p>Шукаємо тих, хто любить свою справу, людей та атмосферу турботи.</p>
+      </div>
+
+      <div class="careers-grid">
+        <article class="career-card">
+          <div class="career-card__upper">
+            <span class="career-kicker">ВАКАНСІЯ 01 / BEAUTY</span>
+            <span class="career-symbol" aria-hidden="true">✳</span>
+          </div>
+          <h3>Лашмейкер <span class="muted-slash">/</span> Бровіст</h3>
+          <p class="career-summary">Акуратність, любов до деталей, професійний підхід.</p>
+          <div class="career-detail-title">Кого шукаємо</div>
+          <p>Майстра, який цінує чистоту роботи, комфорт клієнта та бажання розвиватися у спокійній естетичній студії.</p>
+          <div class="career-perks">
+            <span>Комфортне робоче місце</span>
+            <span>Гнучкий графік</span>
+            <span>Підтримка команди</span>
+          </div>
+          <button type="button" class="button button-dark career-apply" data-job="Лашмейкер / Бровіст">
+            <span>Відгукнутися</span>
+            <svg><use href="#ico-arrow-ur"/></svg>
+          </button>
+        </article>
+
+        <article class="career-card">
+          <div class="career-card__upper">
+            <span class="career-kicker">ВАКАНСІЯ 02 / MASSAGE</span>
+            <span class="career-symbol" aria-hidden="true">✳</span>
+          </div>
+          <h3>Майстер масажу</h3>
+          <p class="career-summary">Техніка, увага до гостей і щире бажання допомагати відпочивати.</p>
+          <div class="career-detail-title">Кого шукаємо</div>
+          <p>Спеціаліста з володінням класичними та релакс-техніками, повагою до особистих меж та турботою про кожного гостя.</p>
+          <div class="career-perks">
+            <span>Обладнаний кабінет</span>
+            <span>Стабільний потік гостей</span>
+            <span>Атмосфера турботи</span>
+          </div>
+          <button type="button" class="button button-dark career-apply" data-job="Майстер масажу">
+            <span>Відгукнутися</span>
+            <svg><use href="#ico-arrow-ur"/></svg>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Питання та відповіді -->
+    <section class="section faq-section motion-reveal" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="eyebrow">06 / Q&amp;A</span>
+          <h2>Питання та <em>відповіді.</em></h2>
+          <p>Зібрали відповіді на найчастіші запитання про запис, подарункові сертифікати та підготовку до процедур.</p>
+          <button type="button" class="text-link" data-open-booking="general">Записатися онлайн <span>↗</span></button>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>
+              <span>Як записатися на процедуру?</span>
+              <span class="faq-plus"><svg><use href="#ico-plus"/></svg></span>
+            </summary>
+            <div class="faq-answer">Натисніть кнопку запису на сайті та перейдіть на сторінку <a href="https://bookon.ua/s/sens_studio.krop" target="_blank" rel="noopener noreferrer">Bookon</a>, де ви зможете обрати потрібну послугу та доступний час.</div>
+          </details>
+
+          <details>
+            <summary>
+              <span>Чи можна замовити подарунковий сертифікат?</span>
+              <span class="faq-plus"><svg><use href="#ico-plus"/></svg></span>
+            </summary>
+            <div class="faq-answer">Так, на будь-яку суму або будь-яку послугу студії; для оформлення зв’яжіться з нами через <a href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">Instagram</a>.</div>
+          </details>
+
+          <details>
+            <summary>
+              <span>Чи є парний масаж та масаж у чотири руки?</span>
+              <span class="faq-plus"><svg><use href="#ico-plus"/></svg></span>
+            </summary>
+            <div class="faq-answer">Так, обидві послуги доступні; запис потребує попереднього уточнення доступності двох майстрів на потрібний час.</div>
+          </details>
+
+          <details>
+            <summary>
+              <span>Що потрібно знати перед вогняним масажем?</span>
+              <span class="faq-plus"><svg><use href="#ico-plus"/></svg></span>
+            </summary>
+            <div class="faq-answer">Необхідно попередньо проконсультуватися з майстром, обговорити стан здоров’я та врахувати протипоказання.</div>
+          </details>
+
+          <details>
+            <summary>
+              <span>Де знаходиться SENS studio?</span>
+              <span class="faq-plus"><svg><use href="#ico-plus"/></svg></span>
+            </summary>
+            <div class="faq-answer">м. Кропивницький, вул. Театральна, 28.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Відгуки -->
+    <section class="section container reviews motion-reveal" id="reviews">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">07 / ВРАЖЕННЯ ГОСТЕЙ</span>
+          <h2>Найкращі слова — від <em>наших гостей.</em></h2>
+        </div>
+        <p>Реальні історії та враження гостей у збережених історіях нашої сторінки Instagram.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <a class="review-card" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 із 5">★★★★★</span>
+            <span class="review-number">01 / HIGHLIGHTS</span>
+          </div>
+          <p class="review-quote">Відгук про атмосферу студії</p>
+          <div class="review-bottom">
+            <span>Instagram Highlights</span>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
+
+        <a class="review-card" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 із 5">★★★★★</span>
+            <span class="review-number">02 / HIGHLIGHTS</span>
+          </div>
+          <p class="review-quote">Відгук після процедури нарощення вій</p>
+          <div class="review-bottom">
+            <span>Instagram Highlights</span>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
+
+        <a class="review-card" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 із 5">★★★★★</span>
+            <span class="review-number">03 / HIGHLIGHTS</span>
+          </div>
+          <p class="review-quote">Відгук після процедури масажу</p>
+          <div class="review-bottom">
+            <span>Instagram Highlights</span>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="reviews-link">
+        <a class="text-link" href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">Переглянути всі відгуки <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- Контакти -->
+    <section class="contact-section motion-reveal" id="contacts">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-photo">
+            <img src="assets/studio-space.webp" alt="Інтер'єр та зона очікування SENS studio">
+            <span class="contact-photo-sign">SENS STUDIO · КРОПИВНИЦЬКИЙ</span>
+          </div>
+
+          <div class="contact-copy">
+            <span class="eyebrow">08 / КОНТАКТИ</span>
+            <h2>Ваш час <em>починається тут.</em></h2>
+            <p>Оберіть зручний час онлайн або зв’яжіться з нами для консультації чи замовлення сертифіката.</p>
+
+            <a class="button button-dark button-large" href="https://bookon.ua/s/sens_studio.krop" target="_blank" rel="noopener noreferrer">
+              <span>Записатися онлайн</span>
+              <svg><use href="#ico-arrow-ur"/></svg>
+            </a>
+
+            <div class="contact-meta">
+              <div>
+                <span class="contact-meta-label">АДРЕСА</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9%2C+%D0%B2%D1%83%D0%BB.+%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%2C+28" target="_blank" rel="noopener noreferrer">м. Кропивницький,<br>вул. Театральна, 28 ↗</a>
+              </div>
+              <div>
+                <span class="contact-meta-label">ТЕЛЕФОН</span>
+                <a href="tel:+380733116950">+380 73 311 69 50</a>
+              </div>
+              <div>
+                <span class="contact-meta-label">INSTAGRAM</span>
+                <a href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">@sens_studio.krop ↗</a>
+              </div>
+              <div>
+                <span class="contact-meta-label">ОНЛАЙН-ЗАПИС</span>
+                <a href="https://bookon.ua/s/sens_studio.krop" target="_blank" rel="noopener noreferrer">bookon.ua/s/sens_studio.krop ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="footer-wordmark" href="#top" aria-label="SENS studio — на початок">
+          <img src="assets/logo-sens-original-sharp.png" alt="SENS studio" width="147" height="77">
+        </a>
+
+        <p class="footer-description">Студія краси та масажу у Кропивницькому. Простір спокою, естетики та дбайливого догляду за собою.</p>
+
+        <div class="footer-menu">
+          <a href="#about">Про нас</a>
+          <a href="#services">Послуги</a>
+          <a href="#rituals">Особливі ритуали</a>
+          <a href="#certificates">Сертифікати</a>
+          <a href="#careers">Вакансії</a>
+          <a href="#faq">Питання та відповіді</a>
+        </div>
+
+        <div class="footer-contacts">
+          <span>м. Кропивницький, вул. Театральна, 28</span>
+          <a href="tel:+380733116950">+380 73 311 69 50</a>
+          <a href="https://www.instagram.com/sens_studio.krop/" target="_blank" rel="noopener noreferrer">@sens_studio.krop ↗</a>
+          <button type="button" class="footer-book-link" data-open-booking="general">Онлайн-запис Bookon ↗</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> SENS studio · Кропивницький</span>
+        <a href="#top">На початок ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальне вікно -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal-panel" id="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <div class="modal-header">
+        <span class="modal-eyebrow" id="modal-eyebrow">SENS STUDIO</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Закрити вікно">
+          <svg><use href="#ico-close"/></svg>
+        </button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
 </body>
 </html>
