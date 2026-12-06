@@ -358,3 +358,139 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+/* ===== ПАДАЮЩИЙ СНЕГ ===== */
+(() => {
+  const canvas = document.getElementById('snow-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  let width = (canvas.width = window.innerWidth);
+  let height = (canvas.height = window.innerHeight);
+
+  const isMobile = width < 780;
+  const flakeCount = isMobile ? 45 : 90;
+
+  const flakes = Array.from({ length: flakeCount }, () => ({
+    x: Math.random() * width,
+    y: Math.random() * height,
+    r: Math.random() * 2.6 + 1.2,
+    speedY: Math.random() * 1.1 + 0.5,
+    speedX: Math.random() * 0.6 - 0.3,
+    drift: Math.random() * Math.PI * 2,
+    opacity: Math.random() * 0.45 + 0.45
+  }));
+
+  window.addEventListener('resize', () => {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+  });
+
+  function renderSnow() {
+    ctx.clearRect(0, 0, width, height);
+
+    for (const f of flakes) {
+      f.drift += 0.015;
+      f.y += f.speedY;
+      f.x += f.speedX + Math.sin(f.drift) * 0.35;
+
+      if (f.y > height + 10) {
+        f.y = -10;
+        f.x = Math.random() * width;
+      }
+      if (f.x > width + 10) f.x = -10;
+      if (f.x < -10) f.x = width + 10;
+
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(185, 205, 225, ${f.opacity})`;
+      ctx.shadowColor = 'rgba(90, 110, 135, 0.25)';
+      ctx.shadowBlur = 2;
+      ctx.fill();
+    }
+
+    requestAnimationFrame(renderSnow);
+  }
+
+  renderSnow();
+})();
+/* ===== АВТОНОМНЫЙ СНЕГОПАД ===== */
+(() => {
+  function initSnow() {
+    if (window.__sensSnowStarted) return;
+    window.__sensSnowStarted = true;
+
+    let canvas = document.getElementById('snow-canvas');
+    if (!canvas) {
+      canvas = document.createElement('canvas');
+      canvas.id = 'snow-canvas';
+      canvas.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(canvas);
+    }
+
+    Object.assign(canvas.style, {
+      position: 'fixed',
+      top: '0',
+      left: '0',
+      width: '100vw',
+      height: '100vh',
+      pointerEvents: 'none',
+      zIndex: '900'
+    });
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    let width = (canvas.width = window.innerWidth);
+    let height = (canvas.height = window.innerHeight);
+
+    const flakeCount = width < 780 ? 45 : 90;
+    const flakes = Array.from({ length: flakeCount }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      r: Math.random() * 2.6 + 1.2,
+      speedY: Math.random() * 1.1 + 0.5,
+      speedX: Math.random() * 0.6 - 0.3,
+      drift: Math.random() * Math.PI * 2,
+      opacity: Math.random() * 0.45 + 0.45
+    }));
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    });
+
+    function render() {
+      ctx.clearRect(0, 0, width, height);
+
+      for (const f of flakes) {
+        f.drift += 0.015;
+        f.y += f.speedY;
+        f.x += f.speedX + Math.sin(f.drift) * 0.35;
+
+        if (f.y > height + 10) {
+          f.y = -10;
+          f.x = Math.random() * width;
+        }
+        if (f.x > width + 10) f.x = -10;
+        if (f.x < -10) f.x = width + 10;
+
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(185, 205, 225, ${f.opacity})`;
+        ctx.shadowColor = 'rgba(90, 110, 135, 0.25)';
+        ctx.shadowBlur = 2;
+        ctx.fill();
+      }
+
+      requestAnimationFrame(render);
+    }
+
+    render();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSnow);
+  } else {
+    initSnow();
+  }
+})();

@@ -725,3 +725,177 @@ body.motion-ready .modal-overlay:not([hidden]) .modal-panel{animation:sens-modal
   .about-special__card{grid-template-columns:1fr}
   .about-special__image{height:390px;min-height:0}
 }
+/* ===== НОВОГОДНИЙ СНЕГ И САНТА ===== */
+#snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 900;
+}
+
+.santa-fly {
+  position: fixed;
+  top: 14%;
+  left: -260px;
+  width: 190px;
+  color: #2b2623;
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: 901;
+  animation: santa-across 28s linear infinite;
+}
+
+.santa-fly svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@keyframes santa-across {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+    opacity: 0;
+  }
+  4% {
+    opacity: 0.85;
+  }
+  25% {
+    transform: translate3d(calc(35vw + 90px), -22px, 0) rotate(2deg);
+  }
+  50% {
+    transform: translate3d(calc(70vw + 180px), 12px, 0) rotate(-2deg);
+  }
+  72% {
+    opacity: 0.85;
+  }
+  78%, 100% {
+    transform: translate3d(calc(100vw + 320px), -18px, 0) rotate(3deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 780px) {
+  .santa-fly {
+    top: 11%;
+    width: 135px;
+    animation-duration: 22s;
+  }
+}
+.reindeer {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: deer-bob 0.36s ease-in-out infinite alternate;
+}
+
+.deer-leg {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+}
+
+.leg-main {
+  animation: deer-gallop 0.36s ease-in-out infinite alternate;
+}
+
+.leg-alt {
+  animation: deer-gallop 0.36s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes deer-gallop {
+  0% { transform: rotate(-28deg); }
+  100% { transform: rotate(28deg); }
+}
+
+@keyframes deer-bob {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-2.5px); }
+}
+.santa-fly {
+  position: fixed;
+  top: 13%;
+  left: -260px;
+  width: 190px;
+  opacity: 0.92;
+  pointer-events: none;
+  z-index: 901;
+  animation: santa-across 40s linear infinite;
+}
+
+.santa-fly svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  animation: santa-flip 40s linear infinite;
+}
+
+/* Разворот в сторону полёта, пока Санта скрыт за краем экрана */
+@keyframes santa-flip {
+  0%, 45% { transform: scaleX(1); }
+  46%, 95% { transform: scaleX(-1); }
+  96%, 100% { transform: scaleX(1); }
+}
+
+/* Полёт слева направо, пауза, затем обратно справа налево чуть ниже */
+@keyframes santa-across {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+    opacity: 0;
+  }
+  3% {
+    opacity: 0.92;
+  }
+  18% {
+    transform: translate3d(calc(45vw + 110px), -22px, 0) rotate(2deg);
+  }
+  34% {
+    transform: translate3d(calc(85vw + 220px), 10px, 0) rotate(-2deg);
+    opacity: 0.92;
+  }
+  40% {
+    transform: translate3d(calc(100vw + 320px), -14px, 0) rotate(2deg);
+    opacity: 0;
+  }
+  49% {
+    transform: translate3d(calc(100vw + 320px), 44px, 0) rotate(3deg);
+    opacity: 0;
+  }
+  52% {
+    opacity: 0.92;
+  }
+  68% {
+    transform: translate3d(calc(55vw + 140px), 22px, 0) rotate(-2deg);
+  }
+  84% {
+    transform: translate3d(calc(15vw + 30px), 52px, 0) rotate(2deg);
+    opacity: 0.92;
+  }
+  90% {
+    transform: translate3d(0, 34px, 0) rotate(-3deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 780px) {
+  .santa-fly {
+    top: 11%;
+    width: 135px;
+    animation-duration: 30s;
+  }
+
+  .santa-fly svg {
+    animation-duration: 30s;
+  }
+}
+#snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 900;
+}
