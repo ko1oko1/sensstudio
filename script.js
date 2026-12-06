@@ -200,11 +200,11 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
       <div class="booking-options">
         <button type="button" class="booking-option active" data-dir="beauty">
-          <strong>Вії та брови ↗</strong>
+          <strong>Вії та брови <svg class="inline-arrow"><use href="#ico-arrow-ur"/></svg></strong>
           <span>Нарощення, ламінування, депіляція</span>
         </button>
         <button type="button" class="booking-option" data-dir="massage">
-          <strong>Масаж та SPA ↗</strong>
+          <strong>Масаж та SPA <svg class="inline-arrow"><use href="#ico-arrow-ur"/></svg></strong>
           <span>Тіло, обличчя, ритуали для двох</span>
         </button>
       </div>
