@@ -577,3 +577,39 @@ document.addEventListener('DOMContentLoaded', () => {
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', addSanta) : addSanta();
 })();
 
+// Автозаміна <span class="top-note__star"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5L4.2 16.5"/></svg></span> на векторний SVG на всіх сторінках
+(() => {
+  const replaceAsterisks = () => {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const makeStarSvg = (className, width, height, color) => {
+      const svg = document.createElementNS(svgNS, 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('fill', 'none');
+      svg.setAttribute('stroke', 'currentColor');
+      svg.setAttribute('stroke-width', '1.6');
+      svg.setAttribute('stroke-linecap', 'round');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.className.baseVal = className;
+      svg.style.cssText = `width:${width}px;height:${height}px;flex:none;color:${color};display:inline-block;vertical-align:middle`;
+      const path = document.createElementNS(svgNS, 'path');
+      path.setAttribute('d', 'M12 3v18M4.2 7.5l15.6 9M19.8 7.5L4.2 16.5');
+      svg.appendChild(path);
+      return svg;
+    };
+
+    document.querySelectorAll('.top-note__star, .benefit-icon, .editorial-star').forEach((el) => {
+      if (!el.textContent.includes('<span class="top-note__star"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5L4.2 16.5"/></svg></span>')) return;
+      const isTop = el.classList.contains('top-note__star');
+      const isEditorial = el.classList.contains('editorial-star');
+      const size = isTop ? 12 : isEditorial ? 32 : 22;
+      const color = isTop ? '#e7e7e7' : '#1a1a1a';
+      el.replaceChildren(makeStarSvg('', size, size, color));
+    });
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', replaceAsterisks);
+  } else {
+    replaceAsterisks();
+  }
+})();
