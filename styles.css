@@ -1304,3 +1304,16 @@ body.motion-ready .modal-overlay:not([hidden]) .modal-panel{animation:sens-modal
     height: 14px;
   }
 }
+
+@media (max-width: 780px) {
+  .header-actions .icon-link svg,
+  .menu-toggle svg,
+  .modal-close svg,
+  .button svg,
+  .arrow-text-button svg,
+  .footer-book-link svg {
+    width: 16px !important;
+    height: 16px !important;
+    max-width: none;
+  }
+}
