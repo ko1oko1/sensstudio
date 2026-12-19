@@ -972,3 +972,221 @@ body.motion-ready .modal-overlay:not([hidden]) .modal-panel{animation:sens-modal
     margin-top: 12px;
   }
 }
+
+.gift-copy h1,
+.faq-intro h1 {
+  font: 400 clamp(38px, 4vw, 58px)/1.06 var(--display);
+  letter-spacing: -0.015em;
+  margin: 18px 0 17px;
+}
+
+.gift-copy h1 em,
+.faq-intro h1 em {
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* ===== БАГАТОСТОРІНКОВИЙ ДИЗАЙН ТА НАВІГАЦІЯ ===== */
+.nowrap { white-space: nowrap; }
+
+.desktop-nav { gap: clamp(9px, 1.25vw, 19px); }
+.desktop-nav a { font-size: 10.5px; }
+.desktop-nav a[aria-current="page"],
+.mobile-nav a[aria-current="page"],
+.footer-menu a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.footer-menu-title {
+  font: 500 19px/1.25 var(--display);
+  letter-spacing: 0;
+  margin: 0 0 8px;
+}
+.site-footer { display: block; position: relative; z-index: 1; clear: both; }
+.footer-menu a { display: block; min-height: 21px; }
+
+/* Заголовки H1 на всіх внутрішніх сторінках (у тому числі Сертифікати) */
+.section-heading h1,
+.faq-intro h1,
+.contact-copy h1,
+.gift-copy h1 {
+  font: 400 clamp(38px, 4.3vw, 62px)/1.04 var(--display);
+  letter-spacing: -.018em;
+  margin: 18px 0 0;
+}
+.gift-copy h1 { margin: 22px 0 17px; }
+.section-heading h1 em,
+.faq-intro h1 em,
+.contact-copy h1 em,
+.gift-copy h1 em { font-weight: 400; font-style: italic; }
+
+/* Сітка швидкої навігації 3×2 на головній */
+.site-quick-nav { padding: 73px 0 34px; }
+.site-quick-nav__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--stroke);
+}
+.site-quick-nav__top > span:last-child { font-size: 9px; letter-spacing: .14em; color: #858585; }
+.site-quick-nav__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; }
+.site-quick-nav__grid a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 158px;
+  gap: 10px;
+  padding: 25px 15px 20px 0;
+  border-bottom: 1px solid var(--stroke);
+  transition: color .2s;
+}
+.site-quick-nav__grid a:hover { color: #777; }
+.site-quick-nav__grid a > span:first-child { font-size: 9px; letter-spacing: .16em; color: #909090; }
+.site-quick-nav__grid strong { font: 400 clamp(26px, 2.7vw, 39px)/1.02 var(--display); }
+.site-quick-nav__arrow { position: absolute; right: 12px; bottom: 20px; font: 22px/1 var(--sans); }
+.site-quick-nav__bottom { display: flex; flex-wrap: wrap; gap: 23px; margin-top: 20px; color: #666; font-size: 11px; }
+.site-quick-nav__bottom a { text-decoration: underline; text-underline-offset: 4px; }
+
+.home-local-note { padding: 45px 0 80px; max-width: 950px; }
+.home-local-note h2 { font: 400 clamp(30px, 3vw, 43px)/1.12 var(--display); margin-bottom: 12px; }
+.home-local-note p,
+.seo-overview-copy p { font-size: 12px; color: #666; line-height: 2; }
+.home-local-note a,
+.seo-overview-copy a,
+.seo-local-note a,
+.seo-intro a { border-bottom: 1px solid #9b9b9b; }
+
+/* Сторінки напрямів (lashes.html, massage.html, services.html) */
+.seo-service-page .section-heading { margin-bottom: 26px; }
+.seo-intro { font-size: 13px; max-width: 920px; color: #666; line-height: 1.95; margin: 0 0 50px; }
+.seo-section-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 28px;
+  justify-content: space-between;
+  border-top: 1px solid #ddd;
+  margin: 38px 0 0;
+  padding: 22px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+.seo-section-navigation a:hover { opacity: .63; }
+.service-category-link { color: #333; border-bottom: 1px solid #888; font-size: 10px; letter-spacing: 0; text-transform: none; }
+
+.seo-price-section { padding-block: 90px 70px; }
+.seo-price-section > h2 { font: 400 clamp(38px, 4.1vw, 60px)/1.04 var(--display); margin: 15px 0; }
+.seo-price-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 35px 50px; margin: 33px 0 30px; }
+.seo-price-block { min-width: 0; }
+.seo-price-block h3 { font: 400 31px/1.1 var(--display); margin: 0 0 18px; }
+.seo-price-block h3 a:hover { opacity: .65; }
+.seo-price-rows { border-top: 1px solid #ddd; }
+.seo-price-row {
+  display: flex;
+  gap: 18px;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+.seo-price-row span { font-size: 12px; color: #333; }
+.seo-price-row a { border-bottom: 1px solid transparent; transition: border-color .2s; }
+.seo-price-row a:hover { border-bottom-color: #1a1a1a; }
+.seo-price-row strong { font-size: 12px; white-space: nowrap; }
+.seo-price-note { font-size: 11px; color: #777; line-height: 1.85; margin: 12px 0 0; }
+.seo-local-note { padding: 0 0 80px; max-width: 950px; }
+.seo-local-note h2 { font: 400 clamp(33px, 3.4vw, 48px)/1.1 var(--display); margin-bottom: 14px; }
+.seo-local-note p { max-width: 850px; font-size: 12px; line-height: 2; color: #666; }
+.seo-overview-copy { padding-top: 20px; padding-bottom: 70px; }
+
+/* Блок атмосфери Editorial та вертикальні картки ритуалів (для about.html) */
+.editorial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin-top: 24px;
+  margin-bottom: 95px;
+  min-height: 495px;
+  background: var(--paper);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.editorial-image { min-height: 495px; overflow: hidden; }
+.editorial-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 57%; }
+.editorial-text {
+  position: relative;
+  padding: clamp(50px, 6vw, 90px) clamp(45px, 5.6vw, 89px);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+}
+.editorial-star { position: absolute; right: 51px; top: 42px; font-size: 34px; }
+.editorial-text h2 { font: 400 clamp(38px, 4vw, 56px)/1.06 var(--display); letter-spacing: -.01em; margin: 29px 0 24px; }
+.editorial-text h2 em { font-weight: 400; font-style: italic; }
+.editorial-text p { color: #777; font-size: 12px; line-height: 2; max-width: 435px; margin-bottom: 25px; }
+
+.about-special__card { display: block; }
+.about-special__image { height: 265px; min-height: 0; }
+.about-special__body { padding: 25px 28px 29px; }
+
+/* Відгуки та Контакти на окремих сторінках */
+.reviews--quotes .review-quote {
+  font: 500 13px/1.9 var(--sans);
+  margin: 34px 0 28px;
+}
+.contact-section--page { padding: 64px 0 110px; }
+
+/* Меню на 9 пунктів переходить у бургер до 1300px */
+@media (max-width: 1300px) {
+  .desktop-nav { display: none; }
+  .menu-toggle { display: flex; }
+  .menu-toggle .menu-svg { display: block; }
+  .menu-toggle[aria-expanded=true] .menu-svg { display: none; }
+  .menu-toggle[aria-expanded=true] .close-svg { display: block; }
+  .mobile-nav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    padding: 25px 35px 32px;
+    background: #fff;
+    box-shadow: 0 17px 22px rgba(0, 0, 0, .06);
+    border-bottom: 1px solid #e9e9e9;
+    flex-direction: column;
+    gap: 0;
+    max-height: calc(100dvh - 95px);
+    overflow-y: auto;
+  }
+  .mobile-nav:not([hidden]) { display: flex; }
+  .mobile-nav > a { padding: 12px 0; border-bottom: 1px solid #efefef; font-weight: 600; font-size: 15px; }
+  .mobile-nav__bottom { display: flex; flex-direction: column; gap: 5px; padding-top: 21px; font-size: 12px; }
+}
+
+@media (max-width: 780px) {
+  .site-quick-nav { padding-top: 48px; }
+  .site-quick-nav__top > span:last-child { display: none; }
+  .site-quick-nav__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+  .site-quick-nav__grid a { min-height: 125px; }
+  .seo-price-layout { grid-template-columns: 1fr; }
+  .seo-intro { font-size: 12px; }
+  .seo-price-section { padding-block: 60px; }
+  .editorial { grid-template-columns: 1fr; margin-bottom: 64px; }
+  .editorial-image { min-height: 320px; height: 320px; }
+  .editorial-text { padding: 40px 28px; }
+  .editorial-star { right: 28px; top: 24px; }
+  .contact-section--page { padding: 32px 0 64px; }
+  .section-heading h1, .faq-intro h1, .contact-copy h1, .gift-copy h1 { font-size: clamp(34px, 8.6vw, 48px); }
+}
+
+@media (max-width: 480px) {
+  .site-quick-nav__grid a { min-height: 112px; padding: 18px 5px 16px 0; }
+  .site-quick-nav__grid strong { font-size: clamp(25px, 6.5vw, 31px); }
+  .site-quick-nav__arrow { right: 0; bottom: 12px; font-size: 16px; }
+  .seo-price-block h3 { font-size: 28px; }
+  .seo-price-section > h2 { font-size: 38px; }
+}

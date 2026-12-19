@@ -336,15 +336,25 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+    const SERVICE_ALIASES = {
+    lashes: 'lash-extensions',
+    lamination: 'lash-brows',
+    depilation: 'face-depilation',
+    'full-massage': 'massage-full',
+    'zone-massage': 'massage-zone',
+    'couples-massage': 'massage-couples'
+  };
+
   document.addEventListener('click', (e) => {
     const serviceBtn = e.target.closest('[data-service]');
     if (serviceBtn) {
       e.preventDefault();
-      openServiceModal(serviceBtn.dataset.service);
+      const rawKey = serviceBtn.dataset.service;
+      openServiceModal(SERVICE_ALIASES[rawKey] || rawKey);
       return;
     }
 
-    const bookingBtn = e.target.closest('[data-open-booking]');
+    const bookingBtn = e.target.closest('[data-open-booking], [data-open="booking"]');
     if (bookingBtn) {
       e.preventDefault();
       openBookingModal();
@@ -439,4 +449,117 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     initSnow();
   }
+})();
+
+// Візуальні покращення: активне меню, акордеон FAQ, фокус у модалці та плавна поява блоків
+(() => {
+  const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.desktop-nav a, .mobile-nav a, .footer-menu a').forEach((link) => {
+    const href = (link.getAttribute('href') || '').split('#')[0];
+    if (href && href === currentFile) {
+      link.setAttribute('aria-current', 'page');
+    }
+  });
+
+  const faqItems = document.querySelectorAll('.faq-list details');
+  faqItems.forEach((item) => {
+    item.addEventListener('toggle', () => {
+      if (!item.open) return;
+      faqItems.forEach((other) => {
+        if (other !== item) other.open = false;
+      });
+    });
+  });
+
+  const overlayEl = document.querySelector('#modal-overlay');
+  const modalEl = document.querySelector('#modal-panel');
+  const modalCloseEl = document.querySelector('#modal-close');
+  const menuBtn = document.querySelector('#menu-toggle');
+  const mobileNav = document.querySelector('#mobile-nav, #mobile-menu');
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 1300 && menuBtn && mobileNav) {
+      menuBtn.setAttribute('aria-expanded', 'false');
+      mobileNav.hidden = true;
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      if (overlayEl && !overlayEl.hidden && modalCloseEl) {
+        modalCloseEl.click();
+      } else if (menuBtn && mobileNav && menuBtn.getAttribute('aria-expanded') === 'true') {
+        menuBtn.setAttribute('aria-expanded', 'false');
+        mobileNav.hidden = true;
+      }
+      return;
+    }
+
+    if (event.key !== 'Tab' || !overlayEl || overlayEl.hidden || !modalEl) return;
+    const focusable = [
+      ...modalEl.querySelectorAll(
+        'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled])'
+      )
+    ].filter((el) => el.getClientRects().length > 0);
+    if (!focusable.length) return;
+
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+
+  if (!('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
+
+  const hero = document.querySelector('.hero');
+  if (hero) {
+    [
+      '.hero-eyebrow', 'h1', '.hero-description',
+      '.hero-main-actions', '.hero-mini-caption', '.hero-mini-grid',
+      '.hero-visual'
+    ].forEach((selector, index) => {
+      const item = hero.querySelector(selector);
+      if (!item) return;
+      item.classList.add('motion-intro');
+      item.style.setProperty('--motion-delay', `${Math.min(index * 95, 560)}ms`);
+    });
+  }
+
+  const targets = document.querySelectorAll(
+    '.section-heading, .benefit-card, .about-special__intro, ' +
+    '.about-special__card, .service-divider, .service-tile, ' +
+    '.gift-inner, .editorial, .faq-intro, .faq-list, ' +
+    '.review-card, .career-card, .contact-copy'
+  );
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('motion-visible');
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+
+  targets.forEach((element) => {
+    element.classList.add('motion-reveal');
+    const parent = element.parentElement;
+    const siblings = parent
+      ? [...parent.children].filter((el) =>
+          el.matches('.benefit-card, .about-special__card, .service-tile, .review-card, .career-card')
+        )
+      : [];
+    const position = siblings.indexOf(element);
+    if (position >= 0) {
+      element.style.setProperty('--motion-delay', `${Math.min(position * 75, 225)}ms`);
+    }
+    observer.observe(element);
+  });
 })();
