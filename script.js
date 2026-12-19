@@ -563,3 +563,17 @@ document.addEventListener('DOMContentLoaded', () => {
     observer.observe(element);
   });
 })();
+
+// Автододавання Санти з оленем на всі сторінки поруч зі снігом
+(() => {
+  const addSanta = () => {
+    if (document.querySelector('.santa-fly')) return;
+    const el = document.createElement('div');
+    el.className = 'santa-fly';
+    el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = `<svg viewBox="0 0 230 74" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="34" r="10" fill="#2d6a4f"/><path d="M20 25l4 3 4-3" stroke="#e09f3e" stroke-width="2" stroke-linecap="round"/><path d="M33 42c0-7 5-11 11-11s11 4 11 11H33Z" fill="#c9382b"/><circle cx="44" cy="24" r="6.5" fill="#fbd3b8"/><path d="M39 25c0 5 3 9 6.5 9s6.5-4 6.5-9c-2 2-4 2.5-6.5 2.5S41 27 39 25Z" fill="#ffffff"/><path d="M37 20c2-7 11-8 14-2l-14 2Z" fill="#c9382b"/><rect x="36.5" y="19" width="15" height="3.2" rx="1.6" fill="#ffffff"/><circle cx="35.5" cy="19.5" r="2.3" fill="#ffffff"/><path d="M14 40h14l6 8h28c6 0 11-4 12-10h6v6c0 7-6 12-14 12H22c-5 0-8-4-8-9v-7Z" fill="#9e2a2b"/><path d="M14 40h14l6 8h28c6 0 11-4 12-10h6" stroke="#e09f3e" stroke-width="2" stroke-linecap="round"/><path d="M10 61h62c6 0 10-3 12-8" stroke="#e09f3e" stroke-width="2.6" stroke-linecap="round"/><path d="M26 56v5M56 56v5" stroke="#e09f3e" stroke-width="2.2"/><path d="M53 36Q112 47 178 31" stroke="#d4a359" stroke-width="1.4" stroke-dasharray="3 2"/><g class="reindeer"><path class="deer-leg leg-alt" d="M150 45l-5 15" stroke="#6b4226" stroke-width="3.2" stroke-linecap="round"/><path class="deer-leg leg-main" d="M180 45l-3 15" stroke="#6b4226" stroke-width="3.2" stroke-linecap="round"/><path d="M141 37l-5-3" stroke="#f5ebe0" stroke-width="3" stroke-linecap="round"/><ellipse cx="165" cy="40" rx="22" ry="9.5" fill="#8b5a2b"/><path d="M178 36l8-13 8 4-7 14Z" fill="#8b5a2b"/><ellipse cx="195" cy="23" rx="8.5" ry="6" transform="rotate(-10 195 23)" fill="#8b5a2b"/><ellipse cx="187" cy="18" rx="3.5" ry="2" transform="rotate(-35 187 18)" fill="#6b4226"/><circle cx="195" cy="21.5" r="1.2" fill="#1d1d1d"/><circle cx="204" cy="23" r="2.8" fill="#e63946"/><path d="M190 17l-3-9m2 4l-4-2m7 6l2-9m-1 4l4-2" stroke="#5c3a1b" stroke-width="1.8" stroke-linecap="round"/><path class="deer-leg leg-main" d="M154 45l5 15" stroke="#8b5a2b" stroke-width="3.4" stroke-linecap="round"/><path class="deer-leg leg-alt" d="M184 45l6 15" stroke="#8b5a2b" stroke-width="3.4" stroke-linecap="round"/></g></svg>`;
+    (document.getElementById('snow-canvas')?.parentNode || document.body).appendChild(el);
+  };
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', addSanta) : addSanta();
+})();
+
