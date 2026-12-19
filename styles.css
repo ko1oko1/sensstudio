@@ -1191,3 +1191,116 @@ body.motion-ready .modal-overlay:not([hidden]) .modal-panel{animation:sens-modal
   .seo-price-section > h2 { font-size: 38px; }
 }
 
+/* ===== МОБІЛЬНА АДАПТАЦІЯ ВСІХ ІКОНОК ===== */
+@media (max-width: 780px) {
+  .icon-link,
+  .menu-toggle,
+  .modal-close {
+    flex-shrink: 0;
+  }
+
+  .icon-link svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .menu-toggle svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  .button svg,
+  .arrow-text-button svg,
+  .footer-book-link svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .inline-arrow {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+  }
+
+  .photo-card__arrow svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+  }
+
+  .pill-arrow svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .faq-plus {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .faq-plus svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+  }
+
+  .modal-close svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  .top-note__star,
+  .benefit-icon,
+  .editorial-star {
+    flex-shrink: 0;
+    line-height: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .icon-link svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .menu-toggle svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .photo-card__arrow {
+    width: 28px;
+    height: 28px;
+  }
+
+  .photo-card__arrow svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .pill-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .pill-arrow svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .faq-plus {
+    width: 28px;
+    height: 28px;
+  }
+
+  .faq-plus svg {
+    width: 14px;
+    height: 14px;
+  }
+}
